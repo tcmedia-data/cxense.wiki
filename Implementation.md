@@ -19,6 +19,7 @@ the initial site selection focuses on linguistic capabilities across English and
 knowledge domains. 
 
 Observation: 
+
 -Deployment and initial data collection is straight forward with no customization on our sites
 
 --One exception to this is the Les Affaires site we dynamically create an element in the DOM to add 
