@@ -23,11 +23,15 @@ Observation:
 --One exception to this is the Les Affaires site we dynamically create an element in the DOM to add 
 a meta tag that cXense can recognize as an author. The usage of a container such as DTM or GTM 
 facilitates this type of DOM manipulation. 
+
 -The notion of groups and sub groups is supported in the JSON result from the /site/group endpoint 
 but not readily available in the UI. 
+
 -All Sites and Site Groups require support assistance to: 
---add the 'tcm' Customer Prefix - this is necessary for certain DMP and Insight functions. 
+--add the 'tcm' Customer Prefix - this is necessary for certain DMP and Insight functions. https://github.com/tcmedia-data/cxense/issues/1
 --enable the DMP functions. 
+https://github.com/tcmedia-data/cxense/issues/2
+
 
 Discover method to deploy to 100+ sites across TC Network
 --leverage python rest api - method proved with TC Partner Site Group - see below
